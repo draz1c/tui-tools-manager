@@ -1,0 +1,10 @@
+# Binaries
+tui-tools-manager
+tui-tools-manager.exe
+
+# Config
+config.yaml
+
+# Go
+vendor/
+go.sum
